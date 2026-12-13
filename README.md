@@ -95,5 +95,5 @@ This project was developed as part of my Data Analytics portfolio to demonstrate
 
 ## Dashboard Preview
 
-![Customer Churn Analysis Dashboard](Customer_Churn_Dashboard.jpg)
+![Customer Churn Analysis Dashboard](customer_churn_dashboard.jpg)
 
